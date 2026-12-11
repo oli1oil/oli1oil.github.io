@@ -1,0 +1,39 @@
+#hoved {
+  width: 600px;
+  height: 400px;
+  display: grid;
+  padding: 30px;
+  gap: 30px;
+  background-color: #e7e7e7;
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: repeat(4, 1fr);
+  grid-template-areas: 
+	  "t t t m th"
+    "t t t m th"
+    "t t t h h"
+    "v v v h h";
+}
+#hoved > div {
+  background-color: #b3d1cf;
+  border: 1px solid black;
+}
+.topp {
+  grid-area: t;
+  border-radius:40px;
+}
+.topph {
+  grid-area: th;
+  border-radius: 40px;
+}
+.venstre {
+  grid-area: v;
+  border-radius:40px;
+}
+.midt {
+  grid-area: m;
+  border-radius: 40px;
+}
+.hoyre {
+  grid-area: h;
+  border-radius:40px;
+}
